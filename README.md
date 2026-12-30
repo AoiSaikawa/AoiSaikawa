@@ -1,16 +1,25 @@
-## Hi there 👋
+<div align="center">
+    <p>
+        <img align="center" alt="count" src="https://count.getloli.com/@adityaThakurIsPro?name=adityaThakurIsPro&theme=booru-lewd">
+    </p>
+</div>
 
-<!--
-**adityaThakurIsPro/adityaThakurIsPro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br>
 
-Here are some ideas to get you started:
+<h2 align="center">Hey there! <img height="35" alt="Kyubey" src="https://raw.githubusercontent.com/innng/innng/master/assets/kyubey.gif"/></h2>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br>
+
+<h2 align="center">✨Statistics👨‍💻</h2>
+
+<p align="center">
+    <img width="625em" src="./github-metrics.svg" />
+</p>
+
+<br>
+
+<h2 align="center">Thanks for visiting! Bye bye</h2>
+
+<p align="center">
+    <img width="480" alt="Goodbye" src="https://raw.githubusercontent.com/mfauzirh/mfauzirh/main/assets/images/goodbye.gif" />
+</p>
