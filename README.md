@@ -1,3 +1,7 @@
+<p align="center">
+    <img width="100%" alt="Yozakura Mutsumi" src="https://raw.githubusercontent.com/salmotide/salmotide/main/img/yozakura%20mutsumi/bg%20mutsumi.webp" />
+</p>
+
 <div align="center">
     <p>
         <img align="center" alt="count" src="https://count.getloli.com/@adityaThakurIsPro?name=adityaThakurIsPro&theme=booru-lewd">
