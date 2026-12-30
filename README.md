@@ -46,7 +46,7 @@
 <h2 align="center">♡ Contribution snake ♡</h2>
 
 <p align="center">
-    <img alt="snake" src="https://raw.githubusercontent.com/adityaThakurIsPro/adityaThakurIsPro/output/github-contribution-grid-snake.svg" />
+    <img alt="snake" src="./snake.svg" />
 </p>
 
 <br>
